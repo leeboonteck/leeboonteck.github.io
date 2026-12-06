@@ -142,7 +142,15 @@ a { color: inherit; }
   .sec-title { margin-bottom: 32px; }
   .row { margin-top: 40px; }
   .row-copy h3 { font-size: 26px; }
-  .strip-in { justify-content: flex-start; }
+  .strip-in { justify-content: center; }
+
+  /* Centre the text on the landing page (the policy page stays left-aligned for reading) */
+  .hero-copy, .row-copy, .card, .ai-card, .foot-in, .credits { text-align: center; }
+  .lead, .row-copy p { margin-left: auto; margin-right: auto; }
+  .cta { justify-content: center; }
+  .cta .badge { margin: -15px 0; }
+  .foot-in { justify-content: center; }
+  .foot nav { justify-content: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
