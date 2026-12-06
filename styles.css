@@ -117,7 +117,7 @@ a { color: inherit; }
 .about-hero { background: linear-gradient(180deg, #FFFFFF 0%, #FFFCF6 100%); padding: 72px 0; text-align: center; }
 .about-hero h1 { font-size: clamp(36px, 5.5vw, 56px); max-width: 16em; margin: 0 auto; }
 .about-hero .lead { margin-left: auto; margin-right: auto; }
-.about-logo { width: 202px; height: auto; margin: 0 auto 22px; }
+.about-logo { width: 202px; height: auto; margin: 0 auto 44px; }
 .about-story { max-width: 720px; }
 .about-story p { font-size: 18px; color: var(--muted); margin-bottom: 18px; }
 .about-story p strong { color: var(--ink); }
