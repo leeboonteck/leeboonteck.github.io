@@ -122,6 +122,11 @@ a { color: inherit; }
 .about-story p { font-size: 18px; color: var(--muted); margin-bottom: 18px; }
 .about-story p strong { color: var(--ink); }
 .row-copy .badge { margin: 12px 0 0 -15px; }
+/* About page: centre all text */
+.about-page .about-story, .about-page .card, .about-page .foot-in, .about-page .credits { text-align: center; }
+.about-page .about-story { margin-left: auto; margin-right: auto; }
+.about-page .foot-in { justify-content: center; }
+.about-page .foot nav { justify-content: center; }
 
 /* Privacy policy page */
 .policy { padding: 56px 0 72px; }
