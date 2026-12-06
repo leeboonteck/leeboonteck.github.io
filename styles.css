@@ -113,6 +113,16 @@ a { color: inherit; }
 .foot a:hover { color: #fff; text-decoration: underline; }
 .credits { margin-top: 14px; font-size: 13px; color: #9C8B70; }
 
+/* About page */
+.about-hero { background: linear-gradient(180deg, #FFFFFF 0%, #FFFCF6 100%); padding: 72px 0; text-align: center; }
+.about-hero h1 { font-size: clamp(36px, 5.5vw, 56px); max-width: 16em; margin: 0 auto; }
+.about-hero .lead { margin-left: auto; margin-right: auto; }
+.about-logo { width: 202px; height: auto; margin: 0 auto 22px; }
+.about-story { max-width: 720px; }
+.about-story p { font-size: 18px; color: var(--muted); margin-bottom: 18px; }
+.about-story p strong { color: var(--ink); }
+.row-copy .badge { margin: 12px 0 0 -15px; }
+
 /* Privacy policy page */
 .policy { padding: 56px 0 72px; }
 .policy-in { max-width: 760px; }
@@ -146,6 +156,7 @@ a { color: inherit; }
 
   /* Centre the text on the landing page (the policy page stays left-aligned for reading) */
   .hero-copy, .row-copy, .card, .ai-card, .foot-in, .credits { text-align: center; }
+  .row-copy .badge { margin: 12px 0 0; }
   .lead, .row-copy p { margin-left: auto; margin-right: auto; }
   .cta { justify-content: center; }
   .cta .badge { margin: -15px 0; }
