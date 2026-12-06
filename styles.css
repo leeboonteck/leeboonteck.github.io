@@ -147,6 +147,9 @@ a { color: inherit; }
 @media (max-width: 820px) {
   body { font-size: 16px; }
   .top nav a:not(.btn) { display: none; }
+  /* About page header on phones: show "Our app" as the button, hide Contact */
+  .top nav a.nav-app { display: inline-block; background: var(--gold); color: var(--ink); font-weight: 600; font-size: 15px; padding: 8px 16px; border-radius: 999px; }
+  .top nav a.nav-contact { display: none; }
   .hero { padding: 36px 0 44px; }
   .hero-in, .row, .trio, .ai-grid { grid-template-columns: 1fr; gap: 28px; }
   .ai-grid { gap: 14px; }
