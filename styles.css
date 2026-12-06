@@ -31,6 +31,11 @@ a { color: inherit; }
 .btn-lg { padding: 15px 28px; font-size: 18px; }
 .link { color: var(--gold-ink); font-weight: 600; }
 
+/* Google Play badge: official artwork, unmodified. Padding keeps Google's clear space (1/4 of badge height = 15px). */
+.badge { display: inline-block; padding: 15px; line-height: 0; border-radius: 8px; }
+.badge img { height: 60px; width: auto; }
+.cta .badge { margin: -15px 0 -15px -15px; }
+
 /* Header */
 .top { position: sticky; top: 0; z-index: 10; background: rgba(251, 244, 230, .94); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
 .top-in { display: flex; align-items: center; justify-content: space-between; height: 64px; }
