@@ -29,15 +29,15 @@
 <main id="main" class="policy">
   <div class="wrap policy-in">
 <h1>Privacy Policy</h1>
-<p>Last updated: December 6, 2026</p>
+<p>Last updated: December 8, 2026</p>
 
 <p>This Privacy Policy describes how Faith Bible (“the App”) handles information when you use it. The App is designed to work fully offline, and we built it to collect as little personal data as possible.</p>
 
 <h2>1. Information We Do Not Collect</h2>
 <p>The App does not require you to create an account, sign in, or provide any personal information (such as your name, email address, or phone number) to use any feature of the App. We do not operate any backend server that stores personal content for the App’s core Bible reading, search, bookmarking, note-taking, or audio features. AI Insight, AI Companion, Ask the Bible, and Personal Reading Plans are one exception — see Section 4. Aggregate usage analytics is a second, separate exception — see Section 6.</p>
 
-<h2>2. Information Stored Only On Your Device</h2>
-<p>The following content you create while using the App is stored locally on your device only, and is never transmitted to us or any third party:</p>
+<h2>2. Information Stored On Your Device</h2>
+<p>The following content you create while using the App is stored on your device, and we never receive it (apart from the basic usage events described in Section 6):</p>
 <ul>
   <li>Bookmarks, highlights, and notes you add to Bible verses</li>
   <li>Your reading history and reading-plan progress</li>
@@ -45,9 +45,11 @@
   <li>App preferences (e.g. font size, color theme, Bible translation, text-to-speech voice selection)</li>
   <li>Any personal reading plans you create, along with your progress on them</li>
   <li>Game and quiz progress — Bible Trivia streaks, points, and per-book mastery; Memory Match, Verse Ladder, and Word Weaver scores and personal bests</li>
+  <li>Garden of Life progress — your plants, water drops, harvests, verse cards, past gardens, and badges, and your plant reminder setting</li>
 </ul>
-<p>Prayer journal entries are stored locally on your device. If you use AI Companion or “Reword with AI” on a prayer entry, the text of that prayer is transmitted off your device to generate a response — see Section 4 below for details. Prayer entries you write without using these AI features are never transmitted anywhere.</p>
-<p>Uninstalling the App permanently deletes this data, as it is not backed up to any cloud service we control.</p>
+<p>If you choose “Share” on a Garden of Life verse card or completed garden, the text is passed to your device’s share menu and sent only to the app you pick.</p>
+<p>Prayer journal entries are stored locally on your device. If you use AI Companion or “Reword with AI” on a prayer entry, the text of that prayer is transmitted off your device to generate a response — see Section 4 below for details. Prayer entries you write without using these AI features are never sent to us or to the AI service.</p>
+<p>Uninstalling the App permanently deletes this data from your device. We do not back it up to any server of ours. Android’s own backup and phone-transfer features, which you control in your device settings, may copy this data (for example, when you set up a new phone). We never receive those copies.</p>
 
 <h2>3. Text-to-Speech (Audio Bible)</h2>
 <p>The “Listen” / Audio Bible feature uses your device’s built-in text-to-speech engine, or an optional downloaded natural-voice engine running entirely on your device, to read Bible verses aloud. Verse text is passed to this engine (provided by your device manufacturer, Google, or processed on-device by the natural-voice engine) entirely on-device; we do not operate or have access to this process.</p>
@@ -68,7 +70,19 @@
 <p>Google AdMob and its ad partners, including Meta Audience Network, may collect device identifiers (such as your advertising ID), IP address, approximate location, device and operating-system information, information about how you interact with ads, and other data to serve and measure ads, prevent fraud, and may use this data to show personalized advertising in accordance with your consent choices and applicable law (e.g. GDPR, UK GDPR). You can review or withdraw your ad consent choices at any time from the App’s consent prompt where applicable. You can also reset your advertising ID or opt out of ad personalization in your Android settings (Settings → Privacy → Ads). For details on how Google handles this data, see Google’s Privacy Policy and Ad Partner privacy requirements. For details on how Meta handles this data, see the <a href="https://www.facebook.com/privacy/policy">Meta Privacy Policy</a>, and to manage your Meta ad preferences, see <a href="https://www.facebook.com/ads/preferences">Meta ad preferences</a>.</p>
 
 <h2>6. Analytics</h2>
-<p>The App uses Google Analytics for Firebase to understand how the App is used in aggregate — for example, how many people open the App, which screens are visited, and how often. This is usage/measurement data only; it does not include your bookmarks, notes, highlights, prayer journal entries, or anything else you write or save in the App, and it is never linked to that content.</p>
+<p>The App uses Google Analytics for Firebase to understand how the App is used — for example, how many people open the App, which screens are visited, and how often.</p>
+<p>It also records some actions:</p>
+<ul>
+  <li>a chapter being finished (the book and chapter)</li>
+  <li>a verse being bookmarked (the book name only)</li>
+  <li>audio playback starting (the book and the voice)</li>
+  <li>a game being completed (which game and difficulty)</li>
+  <li>a reading plan being started</li>
+  <li>the AI features, search, or prayer journal being used (not what you typed or wrote)</li>
+  <li>a widget or the subscribe button being tapped</li>
+</ul>
+<p>For Garden of Life, we record that the game was opened, which daily activity was completed, which seed was planted or harvested, how many days it took to harvest a plant, and how many days it took to complete a garden. We do not record the answers you choose.</p>
+<p>This is usage/measurement data only; it does not include the text of your notes, prayer journal entries, searches, or questions, or which verses you bookmarked or highlighted. We do not link it to your name; the App has no accounts.</p>
 <p>Google Analytics may collect device identifiers and general device information (e.g. device model, OS version, approximate country/region) as part of this measurement. This data is subject to Google’s Privacy Policy. Where applicable (e.g. under GDPR, UK GDPR), this collection follows the same consent choices you make in the App’s advertising consent prompt.</p>
 
 <h2>7. In-App Purchases</h2>
@@ -87,7 +101,7 @@
 <div class="table-wrap"><table>
   <tr><th>Permission</th><th>Why it’s needed</th></tr>
   <tr><td>Internet access</td><td>To load advertisements, process in-app purchases and subscriptions, and to send requests to AI Insight, AI Companion, Ask the Bible, and Personal Reading Plans when you use those features. The App’s core Bible reading, search, bookmarking, and audio features work fully offline.</td></tr>
-  <tr><td>Notifications</td><td>To show a playback control while audio Bible reading continues in the background, and for the optional daily reading reminder.</td></tr>
+  <tr><td>Notifications</td><td>To show a playback control while audio Bible reading continues in the background, and for two optional reminders: the Daily Verse reminder, and the Garden of Life reminder when your plants need water. You can turn each one off in the App’s Settings.</td></tr>
   <tr><td>Foreground service / media playback</td><td>To keep reading Bible audio aloud when you switch away from the App.</td></tr>
 </table></div>
 
@@ -95,7 +109,7 @@
 <p>The App does not knowingly collect personal information from children. Because the App requires no account or personal data to function, no personal information is knowingly collected from any user, including children. We recommend that AI Insight, AI Companion, Ask the Bible, and Personal Reading Plans, which transmit user-submitted text to a cloud service, be used only by users old enough to understand that their input is processed off-device.</p>
 
 <h2>11. Data Retention and Deletion</h2>
-<p>Since all of your content (bookmarks, notes, highlights, journal entries, generated reading plans, preferences) is stored only on your device, you can delete it at any time by clearing the App’s data or uninstalling the App from your device settings.</p>
+<p>All of your content (bookmarks, notes, highlights, journal entries, generated reading plans, Garden of Life progress, preferences) is stored on your device, so you can delete it at any time by clearing the App’s data or uninstalling the App from your device settings. Any copies made by Android’s backup features are managed in your device and Google account settings.</p>
 
 <h2>12. Changes to This Policy</h2>
 <p>We may update this Privacy Policy from time to time, for example when we add new features (such as optional cloud sync in a future version). Any changes will be posted on this page with an updated “Last updated” date. If we introduce a feature that changes how your data is handled (such as an optional account-based cloud backup), we will update this policy before that feature is enabled.</p>
